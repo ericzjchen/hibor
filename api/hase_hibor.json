@@ -1,11 +1,6 @@
 {
   "records": [
     {
-      "website_update_time": "20260707 11:00:00",
-      "fetch_time": "20260707 14:36:31",
-      "hibor_value": 2.71
-    },
-    {
       "website_update_time": "20260708 11:00:00",
       "fetch_time": "20260708 13:41:27",
       "hibor_value": 2.72
@@ -999,6 +994,11 @@
       "website_update_time": "20261230 11:00:00",
       "fetch_time": "20261230 02:10:31",
       "hibor_value": 3.98
+    },
+    {
+      "website_update_time": "20261230 11:00:00",
+      "fetch_time": "20261230 18:05:21",
+      "hibor_value": 3.95
     }
   ]
 }
